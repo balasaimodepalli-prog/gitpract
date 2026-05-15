@@ -1,2 +1,0 @@
-# gitpract
-git practise
